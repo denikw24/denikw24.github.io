@@ -31,6 +31,11 @@ h1,h2,h3{font-family:var(--display);font-weight:400;color:var(--gold-soft);text-
 .store small{display:block;font:800 .7rem var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .store b{font:400 1.15rem var(--display);color:var(--cream)}
 .store[aria-disabled]{cursor:default}
+.store-live{background:var(--gold);border-color:var(--gold-soft);transition:transform .15s,box-shadow .15s}
+.store-live svg{fill:var(--night)}
+.store-live small{color:var(--night2)}
+.store-live b{color:var(--night)}
+.store-live:hover,.store-live:focus-visible{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.35)}
 .store .soon{margin-left:auto;font:800 .7rem var(--body);color:var(--night);background:var(--gold-soft);border-radius:999px;padding:2px 9px;white-space:nowrap}
 .free{margin:16px 0 0;color:var(--muted);font-size:.95rem}
 .free b{color:var(--leaf)}
